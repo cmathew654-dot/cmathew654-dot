@@ -1,35 +1,29 @@
 # Cyril Mathew
 
-Wealth management and practice enablement operator building practical workflow tools around advisor problems I know firsthand.
+I build software for financial advisors. I started with tasks I handled myself, from entering holdings in eMoney to preparing cash-flow diagrams for client meetings.
 
 MBA · Series 7, 63, 65 · San Francisco Bay Area · [LinkedIn](https://www.linkedin.com/in/cyrmath)
 
-## Selected WealthTech Work
+## Advisor workflows
 
-### [AdvisorPrep — RIA AI Meeting-Prep Copilot](https://github.com/cmathew654-dot/ria-meeting-prep-copilot)
+**[eMoney Holdings Entry Assistant](https://github.com/cmathew654-dot/emoney-holdings-entry-assistant)** · [Try the synthetic demo](https://cmathew654-dot.github.io/emoney-holdings-entry-assistant/)
 
-Browser-local synthetic-data demo of a pre-meeting advisor copilot across mock Wealthbox CRM notes and Schwab/Fidelity tax lots. Includes inspectable MCP tool traces, look-through ETF/stock overlap, fee-drag vs. tax impact audit, a wash-sale-guarded cash-raise waterfall (`$0.00` proceeds reconciliation), and a human-gated CRM approval queue.
+A recurring holdings-entry task went from 1–2 hours to 3–5 minutes in my workflow. The assistant flags ambiguous rows and fills reviewed positions. The person reviewing the account makes the final save.
 
-[Live demo](https://cmathew654-dot.github.io/ria-meeting-prep-copilot/)
+**[Client Money Map](https://github.com/cmathew654-dot/money-map-generator)** · [Build a sample map](https://cmathew654-dot.github.io/money-map-generator/)
 
-### [GPU Monte Carlo Lab](https://github.com/cmathew654-dot/gpu-monte-carlo-lab)
+I replaced a manual PowerPoint process with a one-page view of income, accounts, and withdrawals. A map that took me 10–15 minutes now takes 3–4 minutes.
 
-WebGPU and React 19 retirement-planning workbench comparing GBM, historical bootstrap, Student-t, and persistent-volatility Regime-t models with historical cohort replay, shortfall severity, and dual advisor/client views.
+**[Trade Macro Pipeline](https://github.com/cmathew654-dot/trade-macro-pipeline)** · [See a $20,000 example](https://github.com/cmathew654-dot/trade-macro-pipeline#what-it-looks-like)
 
-[Live demo](https://cmathew654-dot.github.io/gpu-monte-carlo-lab/)
+Excel macros clean up holdings, compare ways to raise cash, reconcile proceeds, and prepare an Outlook draft. The advisor reviews the instructions and handles execution.
 
-### [eMoney Holdings Entry Assistant](https://github.com/cmathew654-dot/emoney-holdings-entry-assistant)
+## Planning and meeting preparation
 
-Human-gated, browser-local tool for reviewing custodial holdings CSVs and preparing entries for eMoney. Flags ambiguous rows and leaves Save to the operator (cut a recurring 1–2 hour workflow to 3–5 minutes in daily practice use).
+**[GPU Monte Carlo Lab](https://github.com/cmathew654-dot/gpu-monte-carlo-lab)** · [Compare retirement scenarios](https://cmathew654-dot.github.io/gpu-monte-carlo-lab/)
 
-[Live demo](https://cmathew654-dot.github.io/emoney-holdings-entry-assistant/)
+How much does a retirement projection depend on the return model? Compare four models, replay historical retirements, and see the size and timing of shortfalls in advisor and client views.
 
-### [Client Money Map](https://github.com/cmathew654-dot/money-map-generator)
+**[AdvisorPrep](https://github.com/cmathew654-dot/ria-meeting-prep-copilot)** · [Explore a synthetic household](https://cmathew654-dot.github.io/ria-meeting-prep-copilot/)
 
-Browser-local editor for building standardized one-page client money maps (income, tax buckets, refill waterfall) and exporting them as images or PDFs for review meetings.
-
-[Live demo](https://cmathew654-dot.github.io/money-map-generator/)
-
-### [Trade Macro Pipeline](https://github.com/cmathew654-dot/trade-macro-pipeline)
-
-AI-assisted Excel/VBA workspace for custodian holdings cleanup, raise-cash scenarios, proceeds routing reconciliation, wash-sale flagging, and a reviewed Outlook trade draft. Never places trades or sends email automatically.
+A JavaScript prototype combines sample CRM notes and tax lots into a meeting brief. It highlights overlapping holdings, compares fund fees, and stages follow-ups for review. The tool calls are simulated and the demo makes no live CRM changes.
